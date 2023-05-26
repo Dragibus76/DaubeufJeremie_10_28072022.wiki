@@ -2,7 +2,7 @@
 
 ### Organisation de l'application
 
-L'application se compose pour l'instant d'une [page de connection](https://github.com/Dragibus76/DaubeufJeremie_10_28072022/wiki/page-de-connexion) menant à un [tableau de bord](https://github.com/GoulvenC/GoulvenClech_10_02082021/wiki/Page-tableau-de-bord). Une sidebar permet ensuite de naviguer entre le tableau de bord, un [calendrier](https://github.com/GoulvenC/GoulvenClech_10_02082021/wiki/Page-tableau-de-bord), la [liste des tâches](https://github.com/GoulvenC/GoulvenClech_10_02082021/wiki/Page-tableau-de-bord) et le [messagerie instantanée](https://github.com/GoulvenC/GoulvenClech_10_02082021/wiki/Page-tableau-de-bord) (chat). Deux types d'utilisateurs sont possibles, enseignants ou apprenants, les utilisateurs non enregistrés n'ont pas accès à l'application au delà de la page de connection.
+L'application se compose pour l'instant d'une [page de connection](https://github.com/Dragibus76/DaubeufJeremie_10_28072022/wiki/page-de-connexion) menant à un [tableau de bord](https://github.com/Dragibus76/DaubeufJeremie_10_28072022/wiki/Page-Tableau-de-Bord). Une sidebar permet ensuite de naviguer entre le tableau de bord, un [calendrier](https://github.com/Dragibus76/DaubeufJeremie_10_28072022/wiki/Page-Tableau-de-Bord), la [liste des tâches](https://github.com/Dragibus76/DaubeufJeremie_10_28072022/wiki/Page-Tableau-de-Bord) et le [messagerie instantanée](https://github.com/Dragibus76/DaubeufJeremie_10_28072022/wiki/Page-Tableau-de-Bord) (chat). Deux types d'utilisateurs sont possibles, enseignants ou apprenants, les utilisateurs non enregistrés n'ont pas accès à l'application au delà de la page de connection.
 
 ### Stack Technique
 
