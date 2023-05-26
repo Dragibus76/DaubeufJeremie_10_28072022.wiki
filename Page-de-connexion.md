@@ -1,3 +1,8 @@
+**Documentation**
+
+- [Home](https://github.com/Dragibus76/DaubeufJeremie_10_28072022/wiki) ([organisation application](https://github.com/Dragibus76/DaubeufJeremie_10_28072022/wiki/Organisation-de-l'application#organisation-de-lapplication) | [stack technique](https://github.com/Dragibus76/DaubeufJeremie_10_28072022/wiki/Organisation-de-l'application#stack-technique))
+- Pages de l'application : [Connection](https://github.com/Dragibus76/DaubeufJeremie_10_28072022/wiki/Page-de-connexion) | [Tableau de bord](https://github.com/Dragibus76/DaubeufJeremie_10_28072022/wiki/Page-Tableau-de-Bord) | [Tâches](https://github.com/Dragibus76/DaubeufJeremie_10_28072022/wiki/Page-Tableau-de-Bord) | [Chat](https://github.com/Dragibus76/DaubeufJeremie_10_28072022/wiki/Page-Tableau-de-Bord) | [Calendrier](https://github.com/Dragibus76/DaubeufJeremie_10_28072022/wiki/Page-Tableau-de-Bord)
+
 **Objectif :**
 
 Permettre aux utilisateurs (apprenants et enseignants) de s'inscrire, de se connecter, de récupérer un mot de passe perdu...
