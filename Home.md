@@ -8,3 +8,8 @@ J'ai également réalisé avec [Figma](https://www.figma.com/) une première éb
 
 - [Home](https://github.com/Dragibus76/DaubeufJeremie_10_28072022/wiki) ([organisation application](https://github.com/Dragibus76/DaubeufJeremie_10_28072022/wiki/Organisation-de-l'application#organisation-de-lapplication) | [stack technique](https://github.com/Dragibus76/DaubeufJeremie_10_28072022/wiki/Organisation-de-l'application#stack-technique))
 - Pages de l'application : [Connection](https://github.com/Dragibus76/DaubeufJeremie_10_28072022/wiki/Page-de-connexion) | [Tableau de bord](https://github.com/Dragibus76/DaubeufJeremie_10_28072022/wiki/Page-Tableau-de-Bord) | [Tâches](https://github.com/Dragibus76/DaubeufJeremie_10_28072022/wiki/Page-Tableau-de-Bord) | [Chat](https://github.com/Dragibus76/DaubeufJeremie_10_28072022/wiki/Page-Tableau-de-Bord) | [Calendrier](https://github.com/Dragibus76/DaubeufJeremie_10_28072022/wiki/Page-Tableau-de-Bord)
+
+**Liens Utile**
+- [Repo GitHub](https://github.com/Dragibus76/DaubeufJeremie_10_28072022)
+- [Maquette Figma](https://www.figma.com/file/g1zEsd7MyZxxQmiIOpXqFh/Learn%40Home?type=design&node-id=0%3A1&t=47q7J2YFC3yqHXbe-1)
+- [Kanban du Projet](https://trello.com/b/814sWH7s/daubeufjeremie0928072022)
