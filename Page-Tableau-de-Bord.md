@@ -74,4 +74,4 @@ Alors j'arrive sur la page "Messagerie" avec toutes mes chats
 
 ## Diagramme cas d'usage
 
-![](https://zupimages.net/up/23/21/3wj3.png)
+![](https://zupimages.net/up/23/25/h3ff.png)
